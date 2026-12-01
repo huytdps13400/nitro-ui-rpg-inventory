@@ -92,8 +92,8 @@ a ref. JavaScript does not run per frame.
 
 ## Credits
 
-- The UI layout follows an RPG concept by memoona khan, shared on Pinterest. The bottles, icons
-  and UI art are original Blender renders made with the scripts in `tools/blender/`.
+- The bottles, icons and UI art are original Blender renders made with the scripts in
+  `tools/blender/`.
 - [NitroUI / React Nitro](https://github.com/margelo/react-nitro) and
   [Nitro Modules](https://github.com/mrousavy/nitro) by [Margelo](https://margelo.com).
 - [tgfx](https://github.com/Tencent/tgfx) by Tencent (BSD 3-Clause), prebuilt by

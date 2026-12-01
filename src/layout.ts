@@ -2,7 +2,7 @@ import type { Rect } from "./rpg";
 
 // Screen geometry lives here so a bottle can fly between screens: the modal asks where
 // a potion sits on the screen underneath and lands exactly there.
-// Measurements follow the reference concept (memoona khan), scaled to a 402 pt wide phone.
+// Measurements are in points, laid out for a 402 pt wide phone.
 
 export const bottleAspect = 640 / 768;
 

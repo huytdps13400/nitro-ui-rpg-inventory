@@ -10,7 +10,7 @@ import { useAnimateLayout } from './motion'
 import { potionById, potions, preparePotions } from './potions'
 import { rpg, useScreenFrame, type Rect } from './rpg'
 
-// RPG UI after a Pinterest concept by memoona khan. Bottles and game icons are our own
+// RPG UI. Bottles and game icons are our own
 // Blender renders; liquid, light, notches and the XP bar are drawn live with tgfx.
 export function App() {
   const [ready, setReady] = useState(false)
