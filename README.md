@@ -14,6 +14,10 @@ animated canvases run on screen at once at 60 fps.
   <a href=".github/media/demo.mp4">Watch the full-quality video (60 fps)</a>
 </p>
 
+> **Coming to [Native Cook](https://nativecook.dev).** This RPG inventory is being added to
+> Native Cook, a library of mobile UI blocks. Each block has a preview video and a prompt your
+> coding agent can build it from, in React Native, Swift, Kotlin or Flutter.
+
 ## Highlights
 
 - **React on real UIKit views.** Screens are React 19 components rendered by NitroUI's renderer
@@ -115,4 +119,4 @@ MIT. See `LICENSE`. Third-party components keep their own licenses, listed above
 <!-- Keywords: NitroUI, Nitro UI, React Nitro, react-nitro, Nitro Modules, Margelo, React Native,
 React Native alternative, native UI with React, iOS, UIKit, Metal, GPU shaders, tgfx, Skia
 alternative, RPG UI, game UI, inventory UI, potion, liquid simulation, shared element transition,
-60fps animation, mobile animation showcase -->
+60fps animation, mobile animation showcase, Native Cook, mobile UI blocks, UI prompts for coding agents -->
