@@ -1,0 +1,4 @@
+{
+  "name": "Tixora",
+  "modules": ["Modules/*", "node_modules/react-nitro-glass"]
+}

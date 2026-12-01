@@ -1,0 +1,36 @@
+{
+  "name": "nitro-ui-rpg-inventory",
+  "version": "0.1.0",
+  "description": "RPG inventory UI for iOS built with NitroUI (React Nitro): live GPU shaders, shared-element potion flights, 60 fps.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "app-motionpreferences": "workspace:*",
+    "qrcode-generator": "1.4.4",
+    "react": "19.3.0",
+    "react-nitro-cli": "0.0.1-alpha.17",
+    "react-nitro-glass": "0.0.1-alpha.17",
+    "react-nitro-mmkv": "0.0.1-alpha.17",
+    "react-nitro-navigation": "0.0.1-alpha.17",
+    "react-nitro-renderer": "0.0.1-alpha.17",
+    "app-stagefx": "workspace:*"
+  },
+  "workspaces": [
+    "Modules/*"
+  ],
+  "scripts": {
+    "postinstall": "bun scripts/fetch-tgfx.ts && react-nitro prepare",
+    "start": "react-nitro start",
+    "ios": "react-nitro ios",
+    "android": "react-nitro android",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2"
+  },
+  "patchedDependencies": {
+    "react-nitro-renderer@0.0.1-alpha.17": "patches/react-nitro-renderer@0.0.1-alpha.17.patch"
+  }
+}
